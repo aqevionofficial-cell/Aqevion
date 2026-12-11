@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!-- AQEVION landing page. To change the contact number, search for 919325906962 (every WhatsApp link). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1f2a">
+<title>AQEVION | Digital Systems for Physiotherapy Clinics</title>
+<meta name="description" content="Clinic-branded mobile web links for physiotherapy clinics in India: home exercise guides and WhatsApp pre-visit intake. Zero app downloads required.">
+<meta property="og:title" content="AQEVION | Digital Systems for Physiotherapy Clinics">
+<meta property="og:description" content="Turn WhatsApp into your clinic's digital rehab and intake system. No app downloads.">
+<style>
+  :root{
+    --ink:#0f1f2e; --deep:#0b1f2a; --teal:#0f766e; --teal-dark:#0d5f59; --mint:#5eead4;
+    --tint:#e7f5f2; --muted:#526477; --line:#dbe4ea; --bg:#f4f7f8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:68px}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.55;-webkit-tap-highlight-color:transparent;
+    padding-bottom:calc(84px + env(safe-area-inset-bottom));
+  }
+  .wrap{width:100%;max-width:960px;margin:0 auto;padding:0 18px}
+  a{color:inherit}
+  a:focus-visible{outline:3px solid #2dd4bf;outline-offset:3px}
+
+  nav{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px}
+  .logo{font-weight:800;letter-spacing:.16em;text-decoration:none}
+  .logo b{color:var(--mint)}
+  .navlink{font-size:.9rem;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.3);border-radius:99px;min-height:40px;display:flex;align-items:center;padding:0 16px}
+
+  .hero{background:radial-gradient(circle at 85% 0%,#12615c 0%,var(--deep) 62%);color:#fff;padding:44px 0 52px}
+  .eyebrow{color:var(--mint);font-size:.82rem;font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(1.95rem,7.4vw,3.2rem);line-height:1.12;letter-spacing:-.025em;max-width:17ch}
+  .sub{color:#cfdee5;font-size:1.05rem;margin:16px 0 26px;max-width:56ch}
+  .btn{
+    display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;
+    padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:1.5px solid transparent;
+  }
+  .btn:active{transform:scale(.99)}
+  .btn-mint{background:var(--mint);color:var(--deep)}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-line{border-color:var(--teal);color:var(--teal-dark)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:22px}
+  .chips li{font-size:.82rem;border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:6px 12px;color:#dcebf0}
+
+  section{padding:46px 0}
+  section.white{background:#fff}
+  h2{font-size:clamp(1.5rem,5.4vw,2rem);line-height:1.2;letter-spacing:-.015em;margin-bottom:8px}
+  .lead{color:var(--muted);margin-bottom:24px;max-width:58ch}
+  .grid{display:grid;gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 18px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(15,31,46,.06)}
+  .card h3{font-size:1.15rem;line-height:1.3;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card ul{list-style:none;margin:16px 0 22px;flex:1}
+  .card li{position:relative;padding-left:28px;margin-top:9px;font-size:.93rem}
+  .card li::before{content:"\2713";position:absolute;left:0;color:var(--teal);font-weight:900}
+  .tag{align-self:flex-start;background:var(--tint);color:var(--teal-dark);font-weight:700;font-size:.75rem;border-radius:99px;padding:5px 11px;margin-bottom:12px}
+  .small{text-align:center;color:var(--muted);font-size:.8rem;margin-top:10px}
+  .featured{border:2px solid var(--teal)}
+
+  ol{list-style:none;counter-reset:step}
+  ol li{counter-increment:step;background:var(--bg);border-radius:16px;padding:18px}
+  ol li::before{
+    content:counter(step);display:flex;align-items:center;justify-content:center;width:40px;height:40px;
+    border-radius:12px;background:var(--teal);color:#fff;font-weight:800;margin-bottom:12px;
+  }
+  ol h3{font-size:1.05rem;margin-bottom:4px}
+  ol p{color:var(--muted);font-size:.93rem}
+
+  footer{background:var(--deep);color:#fff;text-align:center;padding:46px 0 32px}
+  footer h2{margin-bottom:10px}
+  footer p{color:#b9ccd5}
+  footer .btn{max-width:420px;margin:22px auto}
+  .copy{font-size:.8rem;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:16px}
+
+  .sticky{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);
+    border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  }
+  .sticky .btn{max-width:480px;margin:0 auto;background:#0b7a43;color:#fff;font-size:.95rem;line-height:1.3}
+
+  @media (min-width:720px){
+    .two{grid-template-columns:repeat(2,1fr)}
+    .three{grid-template-columns:repeat(3,1fr)}
+    .hero{padding:72px 0 80px}
+    .hero .btn{display:inline-flex}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">AQE<b>VION</b></a>
+    <a class="navlink" href="#packages">Packages</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Modern Digital Systems for Physiotherapy Clinics — Zero App Downloads Required</p>
+    <h1>Turn WhatsApp Into Your Clinic's Digital Rehab &amp; Intake System</h1>
+    <p class="sub">Lightweight, clinic-branded mobile links that help your patients stick to their home exercises and send you structured pre-consultation details on WhatsApp.</p>
+    <a class="btn btn-mint" href="#demos">Try Live Clinic Demo</a>
+    <ul class="chips">
+      <li>Built for physiotherapy clinics in India</li>
+      <li>English | हिंदी</li>
+      <li>Opens in the phone browser</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section id="demos">
+    <div class="wrap">
+      <h2>Try the live demos</h2>
+      <p class="lead">Open them on your phone and see what your patient would see. Both use a sample clinic, Apex Physio &amp; Spine Care.</p>
+      <div class="grid two">
+        <article class="card">
+          <span class="tag">Demo 1 · Home exercise</span>
+          <h3>Bilingual Home Exercise Guide (English | हिंदी)</h3>
+          <p>A clear exercise plan patients can follow between visits.</p>
+          <ul>
+            <li>Interactive progress checklist</li>
+            <li>Red-flag pain rules</li>
+            <li>Direct clinic actions</li>
+          </ul>
+          <a class="btn btn-teal" href="https://aqevionofficial-cell.github.io/Apex-physio-demo/" target="_blank" rel="noopener">Open Exercise Guide Demo</a>
+        </article>
+        <article class="card">
+          <span class="tag">Demo 2 · Pre-visit intake</span>
+          <h3>30-Second Smart Pre-Visit Intake</h3>
+          <p>Know the problem before the patient walks in.</p>
+          <ul>
+            <li>Structured pain assessment</li>
+            <li>Red-flag screening</li>
+            <li>Auto-formatted WhatsApp summary</li>
+          </ul>
+          <a class="btn btn-teal" href="https://aqevionofficial-cell.github.io/Apex-physio-demo/intake.html" target="_blank" rel="noopener">Open Intake Demo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" id="how">
+    <div class="wrap">
+      <h2>How it works for your clinic</h2>
+      <p class="lead">Three steps, with nothing for you or your patients to install.</p>
+      <ol class="grid three">
+        <li>
+          <h3>We customize it</h3>
+          <p>We add your clinic name, doctor details and treatment protocols.</p>
+        </li>
+        <li>
+          <h3>You share one link</h3>
+          <p>Send it to patients on WhatsApp, just like any other message.</p>
+        </li>
+        <li>
+          <h3>Patients take action</h3>
+          <p>They follow their exercises and send you a structured intake.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="wrap">
+      <h2>Simple setup packages</h2>
+      <p class="lead">Setup in 24 hours and zero monthly app fees. Message us for a quote that fits your clinic.</p>
+      <div class="grid two">
+        <article class="card">
+          <span class="tag">Start small</span>
+          <h3>Pilot Setup</h3>
+          <p>Try one tool with your own patients first.</p>
+          <ul>
+            <li>Exercise guide <strong>or</strong> pre-visit intake</li>
+            <li>Your clinic name and doctor details</li>
+            <li>24-hour setup</li>
+            <li>No monthly app fees</li>
+          </ul>
+          <a class="btn btn-line" target="_blank" rel="noopener"
+             href="https://wa.me/919325906962?text=Hello%20AQEVION%2C%20I%20am%20interested%20in%20the%20Pilot%20Setup%20for%20my%20physiotherapy%20clinic.%20Please%20share%20the%20details.%0A%0AClinic%20name%3A%0ACity%3A">Ask About Pilot Setup</a>
+        </article>
+        <article class="card featured">
+          <span class="tag">Both tools</span>
+          <h3>Full Clinic Bundle</h3>
+          <p>Cover the patient journey from first message to home rehab.</p>
+          <ul>
+            <li>Exercise guide <strong>and</strong> pre-visit intake</li>
+            <li>Clinic branding, doctor details and protocols</li>
+            <li>24-hour setup</li>
+            <li>No monthly app fees</li>
+          </ul>
+          <a class="btn btn-teal" target="_blank" rel="noopener"
+             href="https://wa.me/919325906962?text=Hello%20AQEVION%2C%20I%20am%20interested%20in%20the%20Full%20Clinic%20Bundle%20for%20my%20physiotherapy%20clinic.%20Please%20share%20the%20details.%0A%0AClinic%20name%3A%0ACity%3A">Ask About Full Bundle</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>See it with your clinic's name on it</h2>
+    <p>Tell us your clinic name and city, and we'll talk you through a custom demo.</p>
+    <a class="btn btn-mint" href="#demos">Try Live Clinic Demo</a>
+    <p class="copy">© 2026 AQEVION. Built for Modern Physiotherapy Practice.</p>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn" target="_blank" rel="noopener"
+     href="https://wa.me/919325906962?text=Hello%20AQEVION%2C%20I%20would%20like%20a%20custom%20demo%20for%20my%20physiotherapy%20clinic.%0A%0AClinic%20name%3A%0ACity%3A">Get Custom Demo for Your Clinic on WhatsApp</a>
+</div>
+
+</body>
+</html>
